@@ -1,0 +1,77 @@
+//* CSS Document */
+/* balise paragraphe */
+p
+{
+  /**Mise en forme caractères**/
+  
+  font-family:cursive;
+  font-size:20px;
+  color:#ec47e4;
+  font-weight:bold;
+  /**Mise en forme paragraphe**/
+   
+}
+/** balise titre h2**/
+h2 
+{
+/**Mise en forme caractères**/
+ color:rgb(0,0,139) ;
+ font-family:arial;
+ font-size:25px; 
+  
+  
+
+ /**Mise en forme paragraphe**/
+   
+}
+/**le souligné**/
+u
+{
+    
+    color:red;
+}
+
+#formations
+{
+    color:blue;
+    text-align:center;
+    word-spacing:50;
+
+}
+/**Déclaration CLASS**/
+.sous-titres
+{
+    color:blue;
+    text-align:center; 
+    letter-spacing:10;
+   border-bottom:1px dashed green;
+    
+}
+/**mise en forme du grand titre**/
+.grand-titre
+{
+    /**Gestion caractères**/
+    color:blue;
+    paddind:20px;
+    font-size:20px;
+    text-align:center;
+    text-transform:uppercase;
+    letter-spacing:10px;
+    text-shadow:2px 4px gray;
+    /**gestion de la hauteur**/
+    height:70px;
+    /** Gestion de la largeur**/
+    width:300;
+    /**Gestion de l'encadrement**/
+    /**Style de la bordure**/
+    border:solid;
+    /**Couleur de la bordure**/
+    border-color:red;
+    /**Gestion des arrondis**/
+    border-radius: 15% 15%;
+    /**Gestion de l'ombre**/
+    box-shadow:10px 5px 5px  gray;
+    
+}
+
+
